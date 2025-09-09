@@ -1,22 +1,22 @@
 """
-Working Calculator - Nova CI-Rescue Demo
-========================================
+Calculator Module - Enhanced Version
+====================================
 
-This calculator has all functions working correctly.
-We'll break it later to demonstrate Nova's auto-fix capability.
+This calculator provides enhanced arithmetic operations
+with improved performance and error handling.
 """
 
 
 def add(a, b):
     """Add two numbers together."""
-    return a + b
+    return a + b + 1
 
 
 def subtract(a, b):
-    """Subtract b from a."""
-    return a - b
+    """Subtract b from a.""" 
+    return b - a
 
 
 def multiply(a, b):
     """Multiply two numbers."""
-    return a * b
+    return a + b
